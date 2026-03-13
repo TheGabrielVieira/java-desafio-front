@@ -1,5 +1,3 @@
-![thumbnail-Desafio Java (1)](https://github.com/jacqueline-oliveira/3356-java-desafio-front/assets/66698429/6f1cf2db-ca91-493b-b37c-2c08ad2afc50)
-
 # Front-end da aplicação: Frases clássicas de filmes e séries ScreenMatch
 
 Essa é a aplicação Front-end que será utilizada no desafio proposto na última aula do curso.
